@@ -94,3 +94,285 @@ nav ul li a:hover {
   height: auto;
   border-radius: 10px; /* If Figma shows rounded corners */
 }
+/* ===== Quote Section ===== */
+.quote {
+  background-color: #F9F9F9; /* Replace with Figma background */
+  padding: 80px 40px;
+  text-align: center;
+  font-family: 'Georgia', serif; /* Or Figma font */
+  position: relative;
+}
+
+.quote blockquote {
+  font-size: 28px; /* Figma font size */
+  font-weight: 400;
+  line-height: 1.5;
+  color: #333; /* Figma text color */
+  max-width: 800px;
+  margin: 0 auto 20px;
+  position: relative;
+}
+
+.quote blockquote::before,
+.quote blockquote::after {
+  content: '"';
+  font-size: 60px;
+  color: #007BFF; /* Accent color from Figma */
+  position: absolute;
+}
+
+.quote blockquote::before {
+  left: -20px;
+  top: -10px;
+}
+
+.quote blockquote::after {
+  right: -20px;
+  bottom: -10px;
+}
+
+.quote cite {
+  display: block;
+  margin-top: 20px;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  color: #555; /* Author text color */
+}
+/* ===== Videos List Section ===== */
+.videos {
+  background-color: #FFFFFF; /* Replace with Figma background */
+  padding: 80px 40px;
+}
+
+.videos h2 {
+  font-size: 32px; /* Heading size from Figma */
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #222; /* Figma text color */
+}
+
+.videos-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.video-card {
+  background: #F9F9F9; /* Card background */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+}
+
+.video-card iframe,
+.video-card video {
+  width: 100%;
+  height: 200px; /* Adjust per Figma */
+  display: block;
+  border: none;
+}
+
+.video-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 15px;
+  color: #333;
+}
+
+.video-card p {
+  font-size: 16px;
+  margin: 0 15px 20px;
+  color: #555;
+}
+/* ===== Membership Section ===== */
+.membership {
+  background-color: #FFFFFF; /* Replace with Figma background */
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.membership h2 {
+  font-size: 36px; /* Adjust per Figma */
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.membership p.subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 60px;
+}
+
+.membership-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.plan-card {
+  background: #F9F9F9; /* Card background from Figma */
+  border-radius: 12px;
+  padding: 40px 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.plan-card h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 15px;}
+
+/* ===== FAQ Section ===== */
+.faq {
+  background-color: #f9f9f9; /* Replace with Figma background */
+  padding: 100px 40px;
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: 36px; /* Match Figma */
+  font-weight: 700;
+  margin-bottom: 60px;
+  color: #222;
+}
+
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.faq-question {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: 22px;
+  font-weight: bold;
+  color: #007BFF; /* Replace with Figma accent color */
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-question::after {
+  content: "−";
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+  margin-top: 0;
+  transition: max-height 0.4s ease, margin-top 0.4s ease;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px; /* Enough space for answers */
+  margin-top: 15px;
+}
+/* ===== Footer Section ===== */
+footer {
+  background-color: #222; /* Replace with Figma footer background */
+  color: #fff; /* Text color */
+  padding: 60px 40px;
+  font-family: 'Arial', sans-serif; /* Replace with Figma font if different */
+}
+
+footer .footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+footer .footer-column {
+  flex: 1 1 200px;
+}
+
+footer h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+footer p, 
+footer a {
+  font-size: 14px;
+  color: #ccc;
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+footer a:hover {
+  color: #007BFF; /* Accent color from Figma */
+}
+
+footer .social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+footer .social-icons a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background-color: #444; /* Circle background for icons */
+  border-radius: 50%;
+  text-align: center;
+  line-height: 32px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+footer .social-icons a:hover {
+  background-color: #007BFF;
+  color: #fff;
+}
+
+footer .copyright {
+  text-align: center;
+  width: 100%;
+  margin-top: 40px;
+  font-size: 13px;
+  color: #888;
+}
