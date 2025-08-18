@@ -1,17 +1,96 @@
-/* styles.css */
-
-/* Example basic styles */
-body {
-  font-family: Arial, sans-serif;
+/* ===== Global Reset ===== */
+* {
   margin: 0;
   padding: 0;
-  background-color: #f9f9f9;
+  box-sizing: border-box;
 }
 
-header, footer {
-  background-color: #222;
-  color: white;
-  padding: 1rem;
-  text-align: center;
+body {
+  font-family: 'Arial', sans-serif; /* Replace with Figma font */
+  color: #333; /* Replace with Figma text color */
+  background-color: #fff; /* Replace with Figma background */
+  line-height: 1.6;
 }
- 
+
+/* ===== Header ===== */
+header {
+  width: 100%;
+  height: 80px; /* Adjust according to Figma */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px; /* Adjust spacing */
+  background-color: #0A0A0A; /* Replace with Figma header color */
+}
+
+header h1 {
+  font-size: 24px; /* Figma font size */
+  font-weight: bold;
+  color: #ffffff; /* Figma text color */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px; /* Space between nav items */
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 16px; /* Adjust per Figma */
+  color: #ffffff; /* Nav link color from Figma */
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #FFD700; /* Example hover color, update per Figma */
+}
+
+/* ===== Hero / First Section ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 40px; /* Adjust to match Figma spacing */
+  background-color: #F5F5F5; /* Replace with Figma section background */
+  min-height: 500px; /* Adjust per Figma */
+}
+
+.hero-text {
+  max-width: 50%; /* Text takes half space */
+}
+
+.hero-text h2 {
+  font-size: 48px; /* Replace with Figma font size */
+  font-weight: bold;
+  color: #111; /* Figma heading color */
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px; /* Figma text size */
+  color: #555; /* Figma paragraph color */
+  margin-bottom: 30px;
+}
+
+.hero-text button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #007BFF; /* Figma button color */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hero-text button:hover {
+  background-color: #0056b3; /* Darker shade per Figma */
+}
+
+.hero-image img {
+  width: 500px; /* Adjust width from Figma */
+  height: auto;
+  border-radius: 10px; /* If Figma shows rounded corners */
+}
